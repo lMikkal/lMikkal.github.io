@@ -1,378 +1,242 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Professional game design portfolio showcasing AAA and indie projects">
-    <title> Andrii Pylypiv | Game Design Portfolio</title>
-    <link rel="preload" href="assets/profile.webp" as="image">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" 
-          integrity="sha384-9ndCyUaIbzAi2FUVXJi0CjmCapSmO7SnpJef0486qhLnuZ2cdeRhO02iuK6FUUVM" crossorigin="anonymous">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" 
-          integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
-    <link rel="stylesheet" href="styles.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Mikka (Andrii Pylypiv) — UI/UX designer who codes. Senior in Boise State's GIMM program, graduating Summer 2027.">
+<title>Mikka | UI/UX Designer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://api.fontshare.com/v2/css?f[]=satoshi@700,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <nav class="navbar navbar-expand-lg navbar-light bg-white fixed-top shadow-sm py-3">
-        <div class="container">
-            <a class="navbar-brand fw-bold fs-3" href="#home">
-                ANDRII<span class="text-danger">PYLYPIV</span>
-            </a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-label="Toggle navigation">
-                <span class="navbar-toggler-icon"></span>
-            </button>
-            <div class="collapse navbar-collapse" id="navbarNav">
-                <ul class="navbar-nav ms-auto">
-                    <li class="nav-item"><a class="nav-link px-3" href="#home">Home</a></li>
-                    <li class="nav-item"><a class="nav-link px-3" href="#projects">Projects</a></li>
-                    <li class="nav-item"><a class="nav-link px-3" href="#about">About</a></li>
-                    <li class="nav-item"><a class="nav-link px-3" href="#skills">Skills</a></li>
-                    <li class="nav-item"><a class="nav-link px-3" href="#contact">Contact</a></li>
-                </ul>
-            </div>
+<nav>
+  <div class="wrap">
+    <a class="brand" href="#home">Mikka</a>
+    <ul>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#process">Process</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main>
+<section id="home" class="dark">
+  <div class="wrap">
+    <!-- Logo: MK monogram in a circle, wave, controller badge top-left -->
+    <svg class="logo" viewBox="0 0 300 300" role="img" aria-label="Mikka logo: MK monogram in a circle with a game controller badge">
+      <circle cx="160" cy="160" r="130" fill="#e0fbfc"/>
+      <circle cx="160" cy="160" r="118" fill="none" stroke="#9db4c0" stroke-width="3"/>
+      <text x="160" y="178" text-anchor="middle" font-family="Satoshi,Inter,sans-serif" font-weight="800" font-size="130" letter-spacing="-8" fill="#253237">MK</text>
+      <path d="M118 212 q21 -18 42 0 t42 0" fill="none" stroke="#5c6b73" stroke-width="7" stroke-linecap="round"/>
+      <circle cx="62" cy="62" r="48" fill="#253237" stroke="#e0fbfc" stroke-width="6"/>
+      <g fill="none" stroke="#e0fbfc" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M40 58 q6 -12 20 -12 h4 q14 0 20 12 l6 20 q2 8 -6 8 q-6 0 -10 -6 h-24 q-4 6 -10 6 q-8 0 -6 -8z"/>
+        <path d="M48 62h12M54 56v12"/>
+      </g>
+      <circle cx="76" cy="60" r="2.5" fill="#e0fbfc"/><circle cx="82" cy="66" r="2.5" fill="#e0fbfc"/>
+    </svg>
+    <h1>Mikka</h1>
+    <p class="role">UI/UX DESIGNER · CODE</p>
+    <p class="tag">Designed. Built. Shipped.</p>
+    <div class="cta">
+      <a class="btn fill" href="#projects">View my work</a>
+      <a class="btn ghost" href="#contact">Get in touch</a>
+    </div>
+  </div>
+</section>
+
+<section id="statement">
+  <div class="wrap">
+    <span class="label">Brand statement</span>
+    <h2>Clear, crafted, and responsive, from the first wireframe to the last line of code.</h2>
+    <div class="pillars">
+      <div class="pillar"><h3>Clear</h3><p>Read at a glance.</p></div>
+      <div class="pillar"><h3>Crafted</h3><p>Detail worked by hand.</p></div>
+      <div class="pillar"><h3>Responsive</h3><p>Fast, adaptive, alive.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="wrap">
+    <span class="label">Selected work</span>
+    <h2>Projects</h2>
+    <p class="intro">Each project is shown through a UI/UX lens: how players read, navigate, and feel the game.</p>
+    <div class="grid">
+
+      <!-- WIP / Rainfall -->
+      <article class="card">
+        <div class="thumb">
+          <img src="assets/rainfall.jpg" alt="Rainfall game work in progress" loading="lazy" onerror="this.remove()">
+          <span class="ph">Screenshot coming soon</span>
+          <span class="status wip">In progress</span>
         </div>
-    </nav>
-
-    <section id="home" class="min-vh-100 d-flex align-items-center bg-dark text-white position-relative">
-        <div class="container position-relative z-1">
-            <div class="row align-items-center g-5">
-                <div class="col-lg-6">
-                    <h1 class="display-3 fw-bold mb-3">Hi, I'm <span class="text-danger">Andrii</span></h1>
-                    <h2 class="h4 text-muted mb-4">Student at Boise State University</h2>
-                    <p class="lead mb-4 opacity-75">Finishing my sophmore year in GIMM (Games, Interactive Media, and Mobile Technology) program</p>
-                    <div class="d-flex flex-wrap gap-3">
-                        <a href="#projects" class="btn btn-danger btn-lg px-4 py-3">View My Work</a>
-                        <a href="#contact" class="btn btn-outline-light btn-lg px-4 py-3">Contact Me</a>
-                    </div>
-                </div>
-                <div class="col-lg-6 text-center mt-5 mt-lg-0">
-                    <img src="assets/face.jpg" alt="Andrii Pylypiv - Game Designer" 
-                         class="img-fluid rounded-3 shadow" 
-                         width="500" height="500"
-                         loading="eager">
-                </div>
-            </div>
+        <div class="body">
+          <h3>Rainfall Project Title</h3> <!-- TODO: replace with the game's name -->
+          <p class="meta">Rainfall · Work in progress</p>
+          <ul>
+            <li>Currently in development with Rainfall.</li>
+            <li>Details and gameplay footage will be added as the project ships.</li>
+          </ul>
+          <div class="chips"><span class="chip">In development</span></div>
         </div>
-        <div class="position-absolute bottom-0 start-0 w-100 overflow-hidden" style="transform: rotate(180deg);">
-            <svg data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" preserveAspectRatio="none">
-                <path d="M0,0V46.29c47.79,22.2,103.59,32.17,158,28,70.36-5.37,136.33-33.31,206.8-37.5C438.64,32.43,512.34,53.67,583,72.05c69.27,18,138.3,24.88,209.4,13.08,36.15-6,69.85-17.84,104.45-29.34C989.49,25,1113-14.29,1200,52.47V0Z" opacity=".25" class="shape-fill"></path>
-                <path d="M0,0V15.81C13,36.92,27.64,56.86,47.69,72.05,99.41,111.27,165,111,224.58,91.58c31.15-10.15,60.09-26.07,89.67-39.8,40.92-19,84.73-46,130.83-49.67,36.26-2.85,70.9,9.42,98.6,31.56,31.77,25.39,62.32,62,103.63,73,40.44,10.79,81.35-6.69,119.13-24.28s75.16-39,116.92-43.05c59.73-5.85,113.28,22.88,168.9,38.84,30.2,8.66,59,6.17,87.09-7.5,22.43-10.89,48-26.93,60.65-49.24V0Z" opacity=".5" class="shape-fill"></path>
-                <path d="M0,0V5.63C149.93,59,314.09,71.32,475.83,42.57c43-7.64,84.23-20.12,127.61-26.46,59-8.63,112.48,12.24,165.56,35.4C827.93,77.22,886,95.24,951.2,90c86.53-7,172.46-45.71,233.88-58.6c12.23-1.93,24.25-3.26,36.8-3.17c12.45.09,24.54,3.58,41.19,9.88,61.15c5.1,13.71,12.67,26.07,22.8,36.2c13.35,13.27,27.99,20.58,45.93,22.42c30.09,3.13,59.31-5.59,85.87-17.6C1139.49,24.91,1193.26,0,1200,0Z" class="shape-fill"></path>
-            </svg>
+      </article>
+
+      <article class="card">
+        <div class="thumb">
+          <img src="assets/lumen.png" alt="Lumen battle screenshot" loading="lazy" onerror="this.remove()">
+          <span class="ph">Lumen</span>
+          <span class="status">Sep 2025 – May 2026</span>
         </div>
-    </section>
-
-    <section id="projects" class="py-5 bg-white">
-        <div class="container py-5">
-            <h2 class="text-center mb-5 display-4 fw-bold">Featured <span class="text-danger">Projects</span></h2>
-            
-            <div class="row g-4">
-                <div class="col-md-6 col-lg-4">
-                    <div class="card h-100 border-0 shadow-sm hover-shadow transition-all">
-                        <div class="position-relative overflow-hidden rounded-top">
-                            <img src="assets/shrodunnit.PNG" class="card-img-top" 
-                                 alt="Shrodunnit" 
-                                 width="600" height="400"
-                                 loading="lazy">
-                            <div class="project-links position-absolute top-0 start-0 w-100 h-100 d-flex justify-content-center align-items-center bg-dark bg-opacity-50 opacity-0 transition-all">
-                                <a href="#project1-details" class="btn btn-danger rounded-circle mx-2" data-bs-toggle="modal"><i class="fas fa-play"></i></a>
-                                <a href="project1-case-study.html" class="btn btn-danger rounded-circle mx-2"><i class="fas fa-info"></i></a>
-                            </div>
-                        </div>
-                        <div class="card-body">
-                            <h3 class="h4">Shrodunnit</h3>
-                            <p class="text-danger small fw-bold mb-2">Lead Game Level Designer</p>
-                            <p class="text-muted mb-3">Designed the level for the Final part of the Game</p>
-                            <div class="d-flex flex-wrap gap-2">
-                                <span class="badge bg-light text-dark">Unity</span>
-                                <span class="badge bg-light text-dark">Lvl Building</span>
-                                <span class="badge bg-light text-dark">Player Controls</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                
-                <div class="col-md-6 col-lg-4">
-                    <div class="card h-100 border-0 shadow-sm hover-shadow transition-all">
-                        <div class="position-relative overflow-hidden rounded-top">
-                            <img src="assets/peaceful.png" class="card-img-top" 
-                                 alt="Peaceful Potions" 
-                                 width="600" height="338"
-                                 loading="lazy">
-                            <div class="project-links position-absolute top-0 start-0 w-100 h-100 d-flex justify-content-center align-items-center bg-dark bg-opacity-50 opacity-0 transition-all">
-                                <a href="#project2-details" class="btn btn-danger rounded-circle mx-2" data-bs-toggle="modal"><i class="fas fa-play"></i></a>
-                                <a href="project2-case-study.html" class="btn btn-danger rounded-circle mx-2"><i class="fas fa-info"></i></a>
-                            </div>
-                        </div>
-                        <div class="card-body">
-                            <h3 class="h4">Peaceful Potions</h3>
-                            <p class="text-danger small fw-bold mb-2">Gameplay Designer</p>
-                            <p class="text-muted mb-3">Created NPC system for the game</p>
-                            <div class="d-flex flex-wrap gap-2">
-                                <span class="badge bg-light text-dark">Unity</span>
-                                <span class="badge bg-light text-dark">NPC</span>
-                                <span class="badge bg-light text-dark">Inventory</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                
-                <div class="col-md-6 col-lg-4">
-                    <div class="card h-100 border-0 shadow-sm hover-shadow transition-all">
-                        <div class="position-relative overflow-hidden rounded-top">
-                            <img src="assets/wip.jpg" class="card-img-top" 
-                                 alt="Top-Down RPG" 
-                                 width="600" height="400"
-                                 loading="lazy">
-                            <div class="project-links position-absolute top-0 start-0 w-100 h-100 d-flex justify-content-center align-items-center bg-dark bg-opacity-50 opacity-0 transition-all">
-                                <a href="#project3-details" class="btn btn-danger rounded-circle mx-2" data-bs-toggle="modal"><i class="fas fa-play"></i></a>
-                                <a href="project3-case-study.html" class="btn btn-danger rounded-circle mx-2"><i class="fas fa-info"></i></a>
-                            </div>
-                        </div>
-                        <div class="card-body">
-                            <h3 class="h4">Top-Down RPG</h3>
-                            <p class="text-danger small fw-bold mb-2">Solo Developer</p>
-                            <p class="text-muted mb-3">Developed a fighting driven RPG (in progress)</p>
-                            <div class="d-flex flex-wrap gap-2">
-                                <span class="badge bg-light text-dark">Unreal Engine</span>
-                                <span class="badge bg-light text-dark">Loot Randomness</span>
-                                <span class="badge bg-light text-dark">Abilities</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
+        <div class="body">
+          <h3>Lumen</h3>
+          <p class="meta">Turn-based battle game · Boise State University</p>
+          <p class="focus"><b>UX FOCUS</b>Making combat readable: whose turn it is, who is acting, and how hits feel.</p>
+          <ul>
+            <li>Architected a turn-based battle system with a centralized TurnManager driving turn order and per-turn state transitions.</li>
+            <li>Built a dynamic battle camera that frames characters from live positions and follows or tracks based on turn ownership.</li>
+            <li>Designed a modular BattleEntity framework for player and AI units, with hooks for abilities, ultimates, and camera punch and zoom feedback.</li>
+          </ul>
+          <div class="chips"><span class="chip">Unity</span><span class="chip">C#</span><span class="chip">Combat</span><span class="chip">Camera</span></div>
         </div>
-    </section>
+      </article>
 
-    <section id="about" class="py-5 bg-light">
-        <div class="container py-5">
-            <div class="row align-items-center g-5">
-                <div class="col-lg-5">
-                    <div class="text-center p-3 bg-white rounded-3 shadow-sm">
-                        <h3 class="text-danger fw-bold mb-1">2</h3>
-                        <p class="mb-0 small">Years in College</p>
-
-                        <div class="text-center p-3 bg-white rounded-3 shadow-sm">
-                            <h3 class="text-danger fw-bold mb-1">4</h3>
-                            <p class="mb-0 small">Projects Completed</p>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-lg-7">
-                    <h2 class="display-4 fw-bold mb-4">About <span class="text-danger">Me</span></h2>
-                    <p class="lead mb-4">I'm a passionate game developer specializing in level design and gameplay systems.</p>
-                    
-                    <div class="mb-4">
-                        <p>My name is Andrii, I'm a student at BSU studying GIMM (Games, Interactive Media, and Mobile). I'm primarily experienced in programming, game and websitedevelopment and creative direction. </p>
-                        <p>I believe great game design should feel like it was made by passionate people, driven by the passion to express their ideas.</p>
-                    </div>
-                    
-                    <div class="d-flex flex-wrap gap-3">
-                        <a href="assets/Pylypiv_Andrii_Resume.pdf" class="btn btn-danger btn-lg px-4 py-3" download>
-                            <i class="fas fa-download me-2"></i> Download Resume
-                        </a>
-                        <a href="#contact" class="btn btn-outline-secondary btn-lg px-4 py-3">
-                            <i class="fas fa-paper-plane me-2"></i> Hire Me
-                        </a>
-                    </div>
-                </div>
-            </div>
+      <article class="card">
+        <div class="thumb">
+          <img src="assets/peaceful.png" alt="Peaceful Potions screenshot" loading="lazy" onerror="this.remove()">
+          <span class="ph">Peaceful Potions</span>
+          <span class="status">Jan 2025 · 48-hr jam</span>
         </div>
-    </section>
-
-    <section id="skills" class="py-5 bg-white">
-        <div class="container py-5">
-            <h2 class="text-center mb-5 display-4 fw-bold">My <span class="text-danger">Skills</span></h2>
-            
-            <div class="row g-4">
-                <div class="col-md-6 col-lg-4">
-                    <div class="p-4 h-100 bg-light rounded-3 shadow-sm hover-shadow transition-all">
-                        <h3 class="h4 mb-4"><i class="fas fa-gamepad text-danger me-2"></i> Game Design</h3>
-                        <ul class="list-unstyled">
-                            <li class="mb-3 d-flex align-items-start">
-                                <i class="fas fa-check text-danger me-2 mt-1"></i>
-                                <div>
-                                    <h4 class="h6 mb-1">Level Design</h4>
-                                    <p class="small text-muted mb-0">Creating balanced and immersive environments</p>
-                                </div>
-                            </li>
-                            <li class="mb-3 d-flex align-items-start">
-                                <i class="fas fa-check text-danger me-2 mt-1"></i>
-                                <div>
-                                    <h4 class="h6 mb-1">Combat Systems</h4>
-                                    <p class="small text-muted mb-0">Designing engaging enemy encounters</p>
-                                </div>
-                            </li>
-                            <li class="mb-3 d-flex align-items-start">
-                                <i class="fas fa-check text-danger me-2 mt-1"></i>
-                                <div>
-                                    <h4 class="h6 mb-1">Ability Systems</h4>
-                                    <p class="small text-muted mb-0">Designing different player abilities</p>
-                                </div>
-                            </li>
-                            <li class="d-flex align-items-start">
-                                <i class="fas fa-check text-danger me-2 mt-1"></i>
-                                <div>
-                                    <h4 class="h6 mb-1">Player Progression</h4>
-                                    <p class="small text-muted mb-0">Balancing difficulty curves</p>
-                                </div>
-                            </li>
-                        </ul>
-                    </div>
-                </div>
-
-                <div class="col-md-6 col-lg-4">
-                    <div class="p-4 h-100 bg-light rounded-3 shadow-sm hover-shadow transition-all">
-                        <h3 class="h4 mb-4"><i class="fas fa-code text-danger me-2"></i> Technical</h3>
-                        <ul class="list-unstyled">
-                            <li class="mb-3 d-flex align-items-start">
-                                <i class="fas fa-check text-danger me-2 mt-1"></i>
-                                <div>
-                                    <h4 class="h6 mb-1">Unreal Engine</h4>
-                                    <p class="small text-muted mb-0">4 month experience with Blueprints</p>
-                                </div>
-                            </li>
-                            <li class="mb-3 d-flex align-items-start">
-                                <i class="fas fa-check text-danger me-2 mt-1"></i>
-                                <div>
-                                    <h4 class="h6 mb-1">Unity</h4>
-                                    <p class="small text-muted mb-0">C# scripting and tool development</p>
-                                </div>
-                            </li>
-                            <li class="mb-3 d-flex align-items-start">
-                                <i class="fas fa-check text-danger me-2 mt-1"></i>
-                                <div>
-                                    <h4 class="h6 mb-1">Web</h4>
-                                    <p class="small text-muted mb-0">Website design and development skills</p>
-                                </div>
-                            </li>
-                            <li class="d-flex align-items-start">
-                                <i class="fas fa-check text-danger me-2 mt-1"></i>
-                                <div>
-                                    <h4 class="h6 mb-1">Prototyping</h4>
-                                    <p class="small text-muted mb-0">Rapid iteration with placeholder assets</p>
-                                </div>
-                            </li>
-                        </ul>
-                    </div>
-                </div>
-
-                <div class="col-md-6 col-lg-4">
-                    <div class="p-4 h-100 bg-light rounded-3 shadow-sm hover-shadow transition-all">
-                        <h3 class="h4 mb-4"><i class="fas fa-users text-danger me-2"></i> Soft Skills</h3>
-                        <ul class="list-unstyled">
-                            <li class="mb-4 d-flex align-items-start">
-                                <i class="fas fa-check text-danger me-2 mt-1"></i>
-                                <div>
-                                    <h4 class="h6 mb-1">Team Work</h4>
-                                    <p class="small text-muted mb-0">Worked with 3 different game design teams</p>
-                                </div>
-                            </li>
-                            <li class="mb-4 d-flex align-items-start">
-                                <i class="fas fa-check text-danger me-2 mt-1"></i>
-                                <div>
-                                    <h4 class="h6 mb-1">Documentation</h4>
-                                    <p class="small text-muted mb-0">Clear design specs</p>
-                                </div>
-                            </li>
-                            <li class="mb-4 d-flex align-items-start">
-                                <i class="fas fa-check text-danger me-2 mt-1"></i>
-                                <div>
-                                    <h4 class="h6 mb-1">Balancing</h4>
-                                    <p class="small text-muted mb-0">Balanced and Tested games</p>
-                                </div>
-                            </li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
+        <div class="body">
+          <h3>Peaceful Potions</h3>
+          <p class="meta">3rd-person potion shop sim · Team of 4</p>
+          <p class="focus"><b>UX FOCUS</b>Shaping crafting, ingredient, and customer interactions into a loop players pick up quickly.</p>
+          <ul>
+            <li>Built within a 48-hour game jam alongside three other students.</li>
+            <li>Designed and implemented potion crafting, ingredient management, and customer interactions.</li>
+          </ul>
+          <div class="chips"><span class="chip">Unity</span><span class="chip">C#</span><span class="chip">Game jam</span></div>
         </div>
-    </section>
+      </article>
 
-    <section id="contact" class="py-5 bg-dark text-white">
-        <div class="container py-5">
-            <h2 class="text-center mb-5 display-4 fw-bold">Get In <span class="text-danger">Touch</span></h2>
-            
-            <div class="row g-5">
-                <div class="col-lg-5">
-                    <div class="pe-lg-4">
-                        <h3 class="h2 mb-4">Contact Information</h3>
-                        <p class="mb-4 opacity-75">Feel free to reach out for collaboration opportunities or just to chat about game design!</p>
-                        
-                        <ul class="list-unstyled">
-                            <li class="mb-3 d-flex align-items-start">
-                                <i class="fas fa-envelope text-danger me-3 mt-1"></i>
-                                <div>
-                                    <h4 class="h6 mb-1">Email</h4>
-                                    <a href="mailto:pylypivandriyt@gmail.com" class="text-white">pylypivandriyt@gmail.com</a>
-                                </div>
-                            </li>
-                            <li class="mb-3 d-flex align-items-start">
-                                <i class="fas fa-phone text-danger me-3 mt-1"></i>
-                                <div>
-                                    <h4 class="h6 mb-1">Phone</h4>
-                                    <a href="tel:+2086166437" class="text-white">(208) 616-6437</a>
-                                </div>
-                            </li>
-                            <li class="mb-4 d-flex align-items-start">
-                                <i class="fas fa-map-marker-alt text-danger me-3 mt-1"></i>
-                                <div>
-                                    <h4 class="h6 mb-1">Location</h4>
-                                    <p class="mb-0">Boise, ID</p>
-                                </div>
-                            </li>
-                        </ul>
-                        
-                        <h4 class="h5 mb-3">Follow Me</h4>
-                        <div class="d-flex gap-3">
-                            <a href="https://www.linkedin.com/in/andrii-pylypiv-92ba36346/" class="text-white fs-5"><i class="fab fa-linkedin"></i></a>
-                            <a href="https://github.com/lMikkal" class="text-white fs-5"><i class="fab fa-github"></i></a>
-                        </div>
-                    </div>
-                </div>
-                
-                <div class="col-lg-7">
-                    <form class="bg-white p-4 p-lg-5 rounded-3 shadow-sm">
-                        <div class="row g-3">
-                            <div class="col-md-6">
-                                <label for="name" class="form-label">Name</label>
-                                <input type="text" class="form-control" id="name" required>
-                            </div>
-                            <div class="col-md-6">
-                                <label for="email" class="form-label">Email</label>
-                                <input type="email" class="form-control" id="email" required>
-                            </div>
-                            <div class="col-12">
-                                <label for="subject" class="form-label">Subject</label>
-                                <input type="text" class="form-control" id="subject">
-                            </div>
-                            <div class="col-12">
-                                <label for="message" class="form-label">Message</label>
-                                <textarea class="form-control" id="message" rows="5" required></textarea>
-                            </div>
-                            <div class="col-12">
-                                <button type="submit" class="btn btn-danger btn-lg px-4 py-3">
-                                    <i class="fas fa-paper-plane me-2"></i> Send Message
-                                </button>
-                            </div>
-                        </div>
-                    </form>
-                </div>
-            </div>
+      <article class="card">
+        <div class="thumb">
+          <img src="assets/shrodunnit.PNG" alt="Shrodunnit screenshot" loading="lazy" onerror="this.remove()">
+          <span class="ph">Shrodunnit</span>
+          <span class="status">Jan – May 2024</span>
         </div>
-    </section>
+        <div class="body">
+          <h3>Shrodunnit</h3>
+          <p class="meta">Visual novel · Boise State University</p>
+          <p class="focus"><b>UX FOCUS</b>Dialogue UI, scene transitions, and branching choices that keep the story easy to follow.</p>
+          <ul>
+            <li>Interactive visual novel inspired by Schrödinger's Cat, blending quantum mechanics with storytelling.</li>
+            <li>Developed branching narrative with Unity's Ink integration.</li>
+            <li>Implemented dialogue systems, scene transitions, and character animations; managed source control on GitHub.</li>
+          </ul>
+          <div class="chips"><span class="chip">Unity</span><span class="chip">Ink</span><span class="chip">C#</span><span class="chip">GitHub</span></div>
+        </div>
+      </article>
 
-    <a href="#home" class="btn btn-danger rounded-circle back-to-top position-fixed bottom-0 end-0 m-4">
-        <i class="fas fa-arrow-up"></i>
-    </a>
+    </div>
+  </div>
+</section>
 
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js" 
-            integrity="sha384-geWF76RCwLtnZ8qwWowPQNguL3RmwHVBC9FhGdlKrxdiJJigb/j/68SIy3Te4Bkz" 
-            crossorigin="anonymous"></script>
+<section id="process" class="dark">
+  <div class="wrap">
+    <span class="label">How I work</span>
+    <h2 style="font-size:clamp(2rem,5vw,3rem);margin-bottom:40px">From wireframe to shipped</h2>
+    <div class="steps" style="--x:0">
+      <div class="step" style="background:var(--slate);color:var(--ice)"><h3>Research</h3><p style="color:var(--aqua)">Understand the player and the problem before drawing anything.</p></div>
+      <div class="step" style="background:var(--slate);color:var(--ice)"><h3>Wireframe</h3><p style="color:var(--aqua)">Sketch flows and layouts fast, with placeholder assets.</p></div>
+      <div class="step" style="background:var(--slate);color:var(--ice)"><h3>Prototype &amp; test</h3><p style="color:var(--aqua)">Build it, watch people use it, and iterate.</p></div>
+      <div class="step" style="background:var(--slate);color:var(--ice)"><h3>Build &amp; ship</h3><p style="color:var(--aqua)">Implement the design in code so what ships matches what was designed.</p></div>
+    </div>
+  </div>
+</section>
 
-    <script src="script.js"></script>
+<section id="about">
+  <div class="wrap about">
+    <div class="facts">
+      <div class="fact"><b>UI/UX Design</b><span>My focus, backed by code</span></div>
+      <div class="fact"><b>Summer 2027</b><span>B.S. in Games, Interactive Media &amp; Mobile Technology, Boise State</span></div>
+      <div class="fact"><b>4 projects</b><span>Including one in active development at Rainfall</span></div>
+    </div>
+    <div>
+      <span class="label">About</span>
+      <h2>Designer first.<br>Builder always.</h2>
+      <p class="lead">I'm Andrii Pylypiv, and I go by Mikka. I'm a senior at Boise State, and I'm heading into UI/UX design.</p>
+      <p>Games taught me UX under pressure. Players don't read manuals, they read the screen. Every project I've worked on came down to the same questions: is it clear, does it respond, and does it feel good to use? That's the lens I bring to every interface.</p>
+      <p>Because I also write the code, in Unity and C#, I design with implementation in mind. I can take an idea from the first wireframe to a working build without losing anything in the handoff.</p>
+      <ul class="points">
+        <li><b>What I do</b>Interface and interaction design, player feedback, dialogue and narrative flow.</li>
+        <li><b>How I work</b>Sketch fast, prototype early, test with real people, then build it properly.</li>
+        <li><b>What I'm after</b>UI/UX design internships and entry-level roles, in games and other interactive products.</li>
+      </ul>
+      <div class="cta">
+        <a class="btn dk" href="assets/Pylypiv_Andrii_Resume.pdf" download>Download resume</a>
+        <a class="btn dk" href="#contact">Hire me</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="wrap">
+    <span class="label">Toolkit</span>
+    <h2>Skills</h2>
+    <p class="intro">Design leads, code backs it up. Each skill below shows up in real project work.</p>
+    <div class="grid">
+      <div class="skill">
+        <h3>UI/UX design</h3>
+        <p class="sk">Interfaces that read at a glance and respond the way players expect.</p>
+        <ul><li>UI/UX design</li><li>Interaction design</li><li>Player feedback</li><li>Dialogue &amp; narrative flow</li></ul>
+        <p class="seen"><b>SEEN IN</b>Shrodunnit dialogue UI · Lumen camera punch and zoom feedback</p>
+      </div>
+      <div class="skill">
+        <h3>Game systems</h3>
+        <p class="sk">The logic behind an experience, built so it can be tuned and extended.</p>
+        <ul><li>Gameplay systems</li><li>Turn-based combat</li><li>Camera systems</li><li>Modular architecture</li></ul>
+        <p class="seen"><b>SEEN IN</b>Lumen TurnManager and BattleEntity framework</p>
+      </div>
+      <div class="skill">
+        <h3>Tools &amp; code</h3>
+        <p class="sk">The stack I use to take a design all the way to a working build.</p>
+        <ul><li>Unity</li><li>C#</li><li>Ink</li><li>GitHub</li></ul>
+        <p class="seen"><b>SEEN IN</b>Lumen, Peaceful Potions, Shrodunnit</p>
+      </div>
+      <div class="skill">
+        <h3>Collaboration</h3>
+        <p class="sk">Comfortable working in teams, under deadlines, and in shared codebases.</p>
+        <ul><li>Team collaboration</li><li>Source control</li><li>Rapid iteration</li></ul>
+        <p class="seen"><b>SEEN IN</b>48-hour game jam with a team of 4 · GitHub workflow on Shrodunnit</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="dark">
+  <div class="wrap">
+    <span class="label">Contact</span>
+    <h2>Let's build something.</h2>
+    <p>Open to UI/UX design internships, collaborations, and full-time roles after graduation.</p>
+    <div class="links">
+      <a class="btn fill" href="mailto:pylypivandriyt@gmail.com">Email me</a>
+      <a class="btn ghost" href="https://www.linkedin.com/in/andrii-pylypiv-92ba36346/" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn ghost" href="https://github.com/lMikkal" target="_blank" rel="noopener">GitHub</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>© <span id="yr">2026</span> Mikka · Boise, ID</footer>
+
+<script src="script.js"></script>
 </body>
 </html>
